@@ -4,6 +4,7 @@
  **Developer:** Alfarizki Aprilia Putri  
  **Mata Kuliah:** Pemrograman Mobile  
  **Dosen Pengampu:** Donny Maulana, S.Kom.,M.M.S.I
+ 
  **Semester:** [3 & 2026]  
 
 ---
@@ -68,27 +69,25 @@ LetsCook/
 ## 5. Susunan Dokumentasi Aplikasi 
 
 ### 🏠 Story Board
-![Main Screen](screenshots/main_screen.png)
+![Main Screen](https://github.com/aprilia55/Pemrograman-Mobile-_-UAS/blob/14a648e1edc092862af7ef4d7424f8fb38b6f927/eb99aac9-a948-4bb6-bfd8-28380462ef9f.jpg)
 
 ### 📋   Wireframe
-![Recipe List](screenshots/recipe_list.png)
-
+![Recipe List](https://github.com/aprilia55/Pemrograman-Mobile-_-UAS/blob/14a648e1edc092862af7ef4d7424f8fb38b6f927/Group%207.png)
 ### 📄 MockUp 
 ![Recipe Detail](screenshots/recipe_detail.png)
 
-### Bahasa 
-![Notification](screenshots/notification.png)
+### Bahasa dan lokasi 
+![foto](https://github.com/aprilia55/Pemrograman-Mobile-_-UAS/blob/14a648e1edc092862af7ef4d7424f8fb38b6f927/Group%208%20(1).png)
+![foto](https://github.com/aprilia55/Pemrograman-Mobile-_-UAS/blob/14a648e1edc092862af7ef4d7424f8fb38b6f927/Group%207.png)
 
 ### 🔔 Notifikasi Reminder  
-![Notification](screenshots/notification.png)
+![Notification](https://github.com/aprilia55/Pemrograman-Mobile-_-UAS/blob/ce8dad4a8e00e19157bfdbbd5fb884c86dcf34f4/WhatsApp%20Image%202026-01-20%20at%2014.04.23.jpeg)
 
 ---
 
 ## ▶️ 6. Demo Aplikasi
 
-🎥 *Rekam layar demo* (klik tombol / buka resep / notifikasi muncul):  
-📌 `screenshots/demo_video.mp4` *(upload file ini ke folder screenshots/ di repo kamu)*
-
+🎥 * [g drive] (https://drive.google.com/file/d/1y4_uhx0OEr9CoooZyJACXWJY_iRr3s2D/view?usp=drivesdk)
 ---
 
 ## 🛠 7. Cara Build & Run
